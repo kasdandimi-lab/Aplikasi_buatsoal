@@ -1,0 +1,6 @@
+{
+  "name": "APAL Mobile - Pembuat Soal & Spreadsheet",
+  "description": "Aplikasi pembuat soal otomatis dengan tampilan smartphone, tema Shopee Orange, autentikasi guru privat, dan integrasi basis data spreadsheet real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
